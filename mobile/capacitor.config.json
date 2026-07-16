@@ -1,0 +1,9 @@
+{
+  "appId": "com.ailive.app",
+  "appName": "AILIVE",
+  "webDir": "../frontend/out",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}

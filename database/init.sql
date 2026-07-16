@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS subscriptions (
+  id SERIAL PRIMARY KEY,
+  plan_name VARCHAR(50) NOT NULL,
+  status VARCHAR(20) NOT NULL DEFAULT 'active'
+);

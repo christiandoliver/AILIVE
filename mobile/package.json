@@ -1,0 +1,16 @@
+{
+  "name": "ailive-mobile-wrapper",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Capacitor-based mobile wrapper scaffold for AILIVE",
+  "scripts": {
+    "build:web": "cd ../frontend && npm run build",
+    "sync": "npx cap sync",
+    "open:ios": "npx cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/ios": "^6.0.0"
+  }
+}

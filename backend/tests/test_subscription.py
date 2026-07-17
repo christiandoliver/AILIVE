@@ -11,6 +11,7 @@ def test_subscription_plans_are_available():
     payload = response.json()
     assert len(payload["plans"]) == 2
     assert payload["plans"][1]["name"] == "Full Access"
+    assert payload["plans"][1]["price"] == "16,10/month"
 
 
 def test_subscription_checkout_completes_for_full_access():
@@ -22,6 +23,7 @@ def test_subscription_checkout_completes_for_full_access():
     payload = response.json()
     assert payload["status"] == "success"
     assert payload["plan"] == "Full Access"
+    assert payload["price"] == "16,10/month"
 
 
 def test_subscription_endpoint_allows_frontend_origins():

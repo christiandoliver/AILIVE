@@ -27,7 +27,7 @@ SUBSCRIPTION_PLANS = [
     },
     {
         "name": "Full Access",
-        "price": "$9.99/month",
+        "price": "16,10/month",
         "description": "Unlock the complete app experience with premium features.",
         "featured": True,
     },
@@ -56,7 +56,7 @@ def checkout_subscription(payload: CheckoutRequest) -> dict[str, object]:
         "status": "success",
         "message": "Subscription activated successfully.",
         "plan": "Full Access",
-        "price": "$9.99/month",
+        "price": "16,10/month",
         "email": payload.email or "customer@example.com",
         "access": "premium",
     }

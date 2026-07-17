@@ -18,7 +18,7 @@ const features = [
 const launchStats = [
   { label: 'Creative modes', value: '5' },
   { label: 'Device families', value: '3' },
-  { label: 'Premium plan', value: '$9.99' },
+  { label: 'Premium plan', value: '16,10 / month' },
 ];
 
 const workflowSteps = [
@@ -225,7 +225,7 @@ export default function HomePage() {
           </div>
           <div>
             <h3>Full Access</h3>
-            <p>Unlock the complete premium experience across every screen.</p>
+            <p>Unlock the complete premium experience across every screen for 16,10 per month.</p>
           </div>
         </div>
 

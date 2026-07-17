@@ -1,0 +1,19 @@
+# Dependency directories
+node_modules/
+frontend/node_modules/
+backend/.venv/
+
+# Build output
+.next/
+out/
+frontend/.next/
+frontend/out/
+
+# Python artifacts
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS/editor artifacts
+.DS_Store
+.vscode/

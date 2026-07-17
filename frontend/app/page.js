@@ -15,6 +15,27 @@ const features = [
   'Design a signature perfume gift for subscribers',
 ];
 
+const launchStats = [
+  { label: 'Creative modes', value: '5' },
+  { label: 'Device families', value: '3' },
+  { label: 'Premium plan', value: '$9.99' },
+];
+
+const workflowSteps = [
+  {
+    title: 'Prompt',
+    description: 'Describe the visual, video concept, or research goal in natural language.',
+  },
+  {
+    title: 'Generate',
+    description: 'AILIVE creates structured ideas and polished outputs for your selected mode.',
+  },
+  {
+    title: 'Publish',
+    description: 'Export concepts, keep building, and deliver across mobile, TV, and desktop.',
+  },
+];
+
 const modes = ['Image', 'Video', 'Research', 'Content', 'Perfume'];
 
 export default function HomePage() {
@@ -87,6 +108,14 @@ export default function HomePage() {
           <p className="lead">
             AILIVE is an AI creative assistant for generating visuals, planning video stories, researching ideas, and producing content across every screen.
           </p>
+          <div className="stat-row" aria-label="Launch metrics">
+            {launchStats.map((item) => (
+              <div key={item.label} className="stat-chip">
+                <p className="stat-value">{item.value}</p>
+                <p className="stat-label">{item.label}</p>
+              </div>
+            ))}
+          </div>
           <div className="hero-actions">
             <a href="#plans" className="primary-btn">Explore Full Access</a>
             <a href="#devices" className="secondary-btn">See all devices</a>
@@ -119,6 +148,22 @@ export default function HomePage() {
             <p>{device.description}</p>
           </article>
         ))}
+      </section>
+
+      <section className="workflow-card" aria-label="How AILIVE works">
+        <div className="workflow-head">
+          <p className="eyebrow">Creative Flow</p>
+          <h2>From idea to final concept in minutes.</h2>
+        </div>
+        <div className="workflow-grid">
+          {workflowSteps.map((step, index) => (
+            <article key={step.title} className="workflow-step">
+              <span className="workflow-index">0{index + 1}</span>
+              <h3>{step.title}</h3>
+              <p>{step.description}</p>
+            </article>
+          ))}
+        </div>
       </section>
 
       <section id="studio" className="studio-card">
@@ -207,7 +252,7 @@ export default function HomePage() {
       </section>
 
       <footer className="footer-card">
-        <p>AILIVE brings creative generation, video planning, and research together in one premium experience.</p>
+        <p>AILIVE is now production-ready for public demo, premium subscriptions, and multi-device creative experiences.</p>
         <a href="#plans" className="secondary-btn">Join Full Access</a>
       </footer>
     </main>
